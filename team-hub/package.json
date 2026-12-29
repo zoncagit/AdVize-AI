@@ -1,0 +1,19 @@
+{
+  "name": "team-hub",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Petit hub MCP prive: le proprietaire, Claude et Muse. Seul le proprietaire peut approuver.",
+  "engines": {
+    "node": ">=22.5"
+  },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning src/server.js",
+    "test": "node --disable-warning=ExperimentalWarning --test test/*.test.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "express": "^5.3.0",
+    "zod": "^4.6.7"
+  }
+}

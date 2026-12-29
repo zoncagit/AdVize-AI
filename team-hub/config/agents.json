@@ -1,0 +1,4 @@
+[
+  { "id": "claude", "name": "Claude", "service": "A REMPLIR: le service que Claude gere (exemple: redaction et analyse)" },
+  { "id": "muse",   "name": "Muse",   "service": "A REMPLIR: le service que Muse gere (exemple: idees creatives)" }
+]
