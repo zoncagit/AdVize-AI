@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Team Hub - proprietaire</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<div id="login" hidden><h1>Team Hub</h1><form id="lf"><input id="pw" type="password" placeholder="Mot de passe proprietaire" autocomplete="current-password"><button>Entrer</button></form><p id="lerr"></p></div>
+<main id="app" hidden>
+  <header><h1>Team Hub</h1><button id="logout">Sortir</button></header>
+  <p id="msg" role="status"></p>
+  <section><h2>En attente de TON approbation</h2><div id="pending"></div></section>
+  <section><h2>Approuves (prets a publier)</h2><div id="approved"></div></section>
+  <section><h2>Publies</h2><div id="published"></div></section>
+  <section><h2>Fermes</h2><div id="closed"></div></section>
+  <section><h2>Cles (Claude et Muse)</h2><div id="agents"></div></section>
+  <section><h2>Journal</h2><div id="audit"></div></section>
+  <section><h2>Outbox (publication simulee)</h2><div id="outbox"></div></section>
+</main>
+<script src="app.js"></script></body></html>
